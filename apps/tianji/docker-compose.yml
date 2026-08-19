@@ -10,7 +10,7 @@ services:
     # Name of the container
     container_name: big-bear-tianji
     # Image to be used for the container
-    image: moonrailgun/tianji:1.32.22@sha256:e128044134cfaa80e8607c4ce196e9daa5d97ae9f6c3b29867bbff378deb9e63
+    image: moonrailgun/tianji:1.32.23@sha256:d7c98c3fb45fbacd7ea3cc1f911f5c82d2aaef0e0aa20eefcf1014d3cf099d1c
     # Container restart policy
     restart: unless-stopped
     # Environment variables for the container
